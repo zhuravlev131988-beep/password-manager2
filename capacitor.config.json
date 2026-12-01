@@ -1,0 +1,12 @@
+{
+  "appId": "com.local.passwordmanager",
+  "appName": "Менеджер паролей",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
